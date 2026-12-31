@@ -22,6 +22,8 @@ supabase==2.5.3
 
 # Background jobs
 celery==5.4.0
+# kombu 5.7+ needs redis-py 6.1+, but celery 5.4 supports redis-py below 6 only.
+kombu==5.6.2
 redis==5.0.4
 flower==2.0.1
 
